@@ -1,0 +1,27 @@
+{
+  "mae": 0.7335762205703861,
+  "rmse": 1.629914349060532,
+  "r2": 0.9009659230349807,
+  "mape": 145508254.4454482,
+  "train_samples": 192754,
+  "val_samples": 41304,
+  "test_samples": 41305,
+  "seq_length": 24,
+  "features": [
+    "hora_sin",
+    "hora_cos",
+    "dia_sin",
+    "dia_cos",
+    "mes_sin",
+    "mes_cos",
+    "temperatura_exterior_c",
+    "ocupacion_pct",
+    "sede_encoded",
+    "periodo_encoded",
+    "es_fin_semana",
+    "es_festivo",
+    "es_semana_parciales",
+    "es_semana_finales"
+  ],
+  "timestamp": "2026-01-30T17:55:04.189923"
+}

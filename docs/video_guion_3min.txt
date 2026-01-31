@@ -1,0 +1,22 @@
+GUION VIDEO (3 MIN) - UPTC Energy AI (Version Simple)
+
+0:00 - 0:20 | Presentacion
+Hola, soy Mateo. En este proyecto desarrollamos una solucion IA para predecir y reducir el consumo energetico en la UPTC.
+
+0:20 - 0:50 | Fase 1
+Entrenamos modelos simples para predecir kWh, consumo de agua y CO2 usando fecha/hora, temperatura, ocupacion y periodo academico.
+
+0:50 - 1:20 | Fase 2
+Detectamos anomalias con una regla simple: consumo mayor a 2 desviaciones estandar por sede y sector.
+Tambien calculamos la hora pico por sector.
+
+1:20 - 1:50 | Fase 3
+Con esas anomalias generamos recomendaciones automticas con ahorro estimado en kWh, CO2 y COP.
+
+1:50 - 2:30 | Fase 4
+Mostramos todo en un dashboard Streamlit con grafico de consumo, tabla de anomalias, recomendaciones y un chatbot simple.
+
+2:30 - 3:00 | Fase 5 y cierre
+Incluimos explicabilidad con importancia de variables y nivel de confianza.
+La solucion es clara, funcional y lista para escalar.
+Gracias.

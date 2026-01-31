@@ -1,0 +1,90 @@
+# UPTC Energy AI - Git Ignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+
+# Data files (large) - Excluir por defecto
+*.parquet
+*.hdf5
+
+# INCLUIR archivos necesarios para el proyecto
+!consumos_uptc_hackday/*.csv
+!fase1_modelado_predictivo/models/*.pkl
+!fase1_modelado_predictivo/models/lstm_weights.h5
+
+# Excluir modelos .keras originales (usamos los pesos extraídos)
+*.keras
+*.joblib
+*.onnx
+
+# ML.NET
+bin/
+obj/
+*.user
+*.suo
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Reports generated
+fase5_explicabilidad/reports/*.png
+fase5_explicabilidad/reports/*.txt
+
+# Power BI
+*.pbix
+
+# Docker
+.docker/
+
+# Keep directories
+!.gitkeep

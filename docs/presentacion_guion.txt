@@ -1,0 +1,40 @@
+GUION PRESENTACION (10 MIN) - UPTC Energy AI (Version Simple)
+
+0:00 - 0:40 | Contexto y objetivo
+- Reto: reducir consumo energetico y huella de carbono en 4 sedes UPTC.
+- Objetivo: predecir consumo, detectar anomalias, recomendar acciones.
+
+0:40 - 2:00 | Fase 1 - Modelado predictivo (simple)
+- Datos sinteticos 2018-2025 con variables: fecha/hora, temperatura, ocupacion,
+  periodo academico, fin de semana, consumo kWh, agua y CO2.
+- Modelo simple de regresion por objetivo (kWh, agua, CO2).
+- Metricas: MAE/RMSE guardadas en simple_metrics.json.
+
+2:00 - 3:20 | Fase 2 - Anomalias y patrones
+- Regla simple: anomalia si consumo > 2 desviaciones estandar del promedio.
+- Patron: hora pico por sector (ej. comedores).
+- Salidas: simple_anomalies.csv y simple_peak_hours.csv.
+
+3:20 - 4:40 | Fase 3 - Recomendaciones
+- Motor de reglas: traducimos anomalias en acciones.
+- Calculamos ahorro kWh, CO2 y COP.
+- Salida: simple_recommendations.csv y resumen de ahorro.
+
+4:40 - 6:20 | Fase 4 - Demo funcional
+- Dashboard Streamlit sencillo con:
+  - Grafico de consumo
+  - Tabla de anomalias
+  - Tabla de recomendaciones
+  - Chatbot simple con respuestas rapidas
+
+6:20 - 7:40 | Fase 5 - Explicabilidad
+- Importancia de variables con permutacion.
+- Se entrega un JSON simple con top features y nivel de confianza.
+
+7:40 - 9:00 | Impacto y resultados
+- Reduccion estimada en kWh, CO2 y COP desde recomendaciones.
+- Enfatizar facilidad de interpretacion.
+
+9:00 - 10:00 | Cierre
+- Solucion clara, funcional y explicable.
+- Listos para demo y entrega.
